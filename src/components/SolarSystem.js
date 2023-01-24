@@ -1,5 +1,4 @@
 import { Component } from 'react';
-import PropTypes from 'prop-types';
 import Title from './Title';
 
 class SolarSystem extends Component {
@@ -12,5 +11,4 @@ class SolarSystem extends Component {
     );
   }
 }
-
 export default SolarSystem;
